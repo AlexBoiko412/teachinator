@@ -1,0 +1,22 @@
+# Coverage measures the application packages only. Test files and Alembic
+# migrations are excluded. NOTE: route-handler and test-function lines that run
+# through the httpx ASGI transport are under-counted by coverage because
+# SQLAlchemy-async uses greenlets which drop the trace function; the handlers
+# are therefore also unit-tested via direct coroutine calls (tests/test_routes_direct.py).
+[run]
+source =
+    api
+    core
+    services
+    schemas
+    models
+    llm
+omit =
+    */__pycache__/*
+
+[report]
+show_missing = True
+exclude_lines =
+    pragma: no cover
+    if __name__ == .__main__.:
+    raise NotImplementedError
