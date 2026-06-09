@@ -1,0 +1,9 @@
+{
+  "type": "quiz",
+  "subtopic": "string - short name of the subtopic (max 60 chars)",
+  "context_sentence": "string - 1-2 narrative sentences that set the scene and embed the question naturally (max 300 chars)",
+  "question": "string - the actual question (max 200 chars)",
+  "options": ["Berlin", "Paris", "London", "Rome"],
+  "correct_answer": "Berlin",
+  "explanation": "string - 1-2 sentences explaining why the answer is correct (max 300 chars)"
+}
