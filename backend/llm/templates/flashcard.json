@@ -1,0 +1,7 @@
+{
+  "type": "flashcard",
+  "subtopic": "string - short name of the subtopic (max 60 chars)",
+  "context_sentence": "string - 1-2 narrative sentences that set the scene (max 300 chars)",
+  "front": "string - the question or term on the front of the card (max 200 chars)",
+  "back": "string - the answer or definition on the back of the card (max 300 chars)"
+}
