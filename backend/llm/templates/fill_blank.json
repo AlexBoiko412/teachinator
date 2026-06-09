@@ -1,0 +1,8 @@
+{
+  "type": "fill_blank",
+  "subtopic": "string - short name of the subtopic (max 60 chars)",
+  "context_sentence": "string - 1-2 narrative sentences that set the scene (max 300 chars)",
+  "question": "string - ПОВНЕ РОЗПОВІДНЕ речення з рівно одним маркером [BLANK] на місці пропущеного ключового слова (cloze). НЕ наказ і НЕ запитання. Підстановка correct_answer замість [BLANK] має давати граматично правильне і правдиве речення (max 200 chars)",
+  "correct_answer": "string - слово або коротка фраза (1-4 слова), що точно заповнює пропуск [BLANK]",
+  "explanation": "string - 1-2 sentences explaining the correct answer (max 300 chars)"
+}
