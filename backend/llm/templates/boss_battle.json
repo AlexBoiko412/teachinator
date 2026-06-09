@@ -1,0 +1,8 @@
+{
+  "scenario": "string - dramatic 2-3 sentence scenario that combines all studied subtopics (max 500 chars)",
+  "question": "string - the complex question requiring synthesis of knowledge (max 300 chars)",
+  "options": ["option text only", "option text only", "option text only", "option text only"],
+  "correct_answer": "must match one of options exactly - plain text, no letter prefix",
+  "explanation": "string - 2-3 sentences explaining the answer and connecting the subtopics (max 500 chars)",
+  "subtopics_tested": ["subtopic1", "subtopic2", "subtopic3"]
+}
